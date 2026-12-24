@@ -192,8 +192,8 @@ importers:
         specifier: ^0.24.2
         version: 0.24.2(supports-color@10.2.2)
       miniflare:
-        specifier: 5.20261210.0
-        version: 5.20261210.0(@types/node@26.6.12)
+        specifier: 5.20261210.1
+        version: 5.20261210.1(@types/node@26.6.12)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
