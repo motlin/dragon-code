@@ -30,7 +30,7 @@
 		"fallow": "^3.58.0",
 		"markdownlint-cli2": "^0.25.0",
 		"miniflare": "5.20261210.1",
-		"typescript": "^7.0.2",
+		"typescript": "^7.1.2",
 		"vite": "catalog:",
 		"vite-plus": "catalog:",
 		"vitest": "catalog:",
